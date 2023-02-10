@@ -26,5 +26,4 @@ Input your BMLT server address, plus a username and password for a user configur
 
 Test, or save these settings. If you've configured this correctly, you will see some ticks showing that your BMLT Root Server is available and can be logged into with these details.
 
-![image](https://user-images.githubusercontent.com/99465040/218083396-a96a839f-99dc-4cca-a069-1a6c177f57af.png)
-
+![image](https://user-images.githubusercontent.com/99465040/218084085-aac0e7aa-f7b6-4944-a00a-3806c8079b5b.png)
