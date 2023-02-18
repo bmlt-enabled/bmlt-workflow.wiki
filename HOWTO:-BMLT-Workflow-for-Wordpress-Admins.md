@@ -80,4 +80,5 @@ If everything is going well, by selecting 'view' on your page from the WordPress
 
 
 
-### Wordpress User Configuration
+## Wordpress User Configuration
+
