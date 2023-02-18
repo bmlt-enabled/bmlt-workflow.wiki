@@ -1,8 +1,11 @@
 # HOWTO: BMLT-Workflow for Wordpress Admins
 
+
 ## Installation
 
 You must have a functioning Wordpress installation to install this plugin. To use the plugin effectively, you require a functioning BMLT server, with BMLT version number >= 2.16.4 , and a login on the BMLT server that will be used to make meeting changes on behalf of change approvers.
+
+
 
 ## BMLT Configuration
 
@@ -13,6 +16,8 @@ This BMLT user needs to be a Service Body Administrator, and enabled to edit for
 
 ![image](https://user-images.githubusercontent.com/99465040/219855703-b3a48563-1ba2-4fdf-ba54-314c53fce127.png)
 
+
+
 ## Wordpress Configuration
 
 Install the plugin by using Add New from your plugins menu:
@@ -22,6 +27,8 @@ Install the plugin by using Add New from your plugins menu:
 Search for `bmlt-workflow` and if it looks similar to below, install.
 
 ![image](https://user-images.githubusercontent.com/99465040/218082080-52d25634-a49e-4f50-a336-efb913c7948e.png)
+
+
 
 ## Plugin Configuration
 
@@ -41,17 +48,21 @@ You need to test these settings before you are allowed to save. If you've config
 
 ![image](https://user-images.githubusercontent.com/99465040/218084085-aac0e7aa-f7b6-4944-a00a-3806c8079b5b.png)
 
+
+
 ### Service Body Configuration
 
 The Service Body configuration tab is where you can choose the BMLT Service Bodies that appear on the end user meeting change form.
 By ticking the 'display on end-user form' box, meetings associated with this service body will be searchable and changes/new meetings can be submitted.
-By adding users to the 'Wordpress users with access' box, wordpress users that you create can be given access to the submissions management page for this service body. If you add the same user to multiple service areas, their submissions management page will show the aggregate of all submissions for all service bodies they are given access to through this page. For more information about configuring WordPress users, see [Wordpress User Configuration] below.
+By adding users to the 'Wordpress users with access' box, wordpress users that you create can be given access to the submissions management page for this service body. If you add the same user to multiple service areas, their submissions management page will show the aggregate of all submissions for all service bodies they are given access to through this page. For more information about configuring WordPress users, see [[Wordpress User Configuration]](https://github.com/bmlt-enabled/bmlt-workflow/wiki/HOWTO:-BMLT-Workflow-for-Wordpress-Admins#wordpress-user-configuration) below.
 
 **Don't forget to press 'Save' to ensure your service body changes are saved to the plugin.**
 
 In the image below, users 'admin' and '2' are provided access to Mid-Hudson Area Service, and this area is also shown on the end-user form.
 
 ![image](https://user-images.githubusercontent.com/99465040/219855997-dc91c023-2f98-4cd0-8843-a820c2450cbb.png)
+
+
 
 ### Wordpress Form Configuration
 
@@ -66,5 +77,7 @@ Inside this page, you need to include the text '[bmltwf-meeting-update-form]'. W
 If everything is going well, by selecting 'view' on your page from the WordPress pages tab, you should see a working BMLT Meeting Change form and be able to search for meetings and perform meeting change requests.
 
 ![image](https://user-images.githubusercontent.com/99465040/219856427-6c124a84-02af-45b4-ac07-c79cf1965275.png)
+
+
 
 ### Wordpress User Configuration
