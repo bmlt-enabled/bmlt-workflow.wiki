@@ -2,7 +2,18 @@
 
 ## Installation
 
-You must have a functioning Wordpress installation to install this plugin. To use the plugin effectively, you require a functioning BMLT server, and a login on the BMLT server that will be used to make meeting changes on behalf of change approvers.
+You must have a functioning Wordpress installation to install this plugin. To use the plugin effectively, you require a functioning BMLT server, with BMLT version number >= 2.16.4 , and a login on the BMLT server that will be used to make meeting changes on behalf of change approvers.
+
+## BMLT Configuration
+
+The plugin works by making changes to BMLT on behalf of Wordpress users. To facilitate this, it requires you to create a BMLT user that will be used to make changes to BMLT meetings.
+This BMLT user needs to be a Service Body Administrator, and enabled to edit for any of the service bodies you wish to use within BMLT-Workflow. Pick a random password for this user and save it somewhere, as you'll need it to configure BMLT integration in the plugin.
+
+![image](https://user-images.githubusercontent.com/99465040/219855694-3bc7b8f0-8e73-4b3d-8dec-a096d2fc3746.png)
+
+![image](https://user-images.githubusercontent.com/99465040/219855703-b3a48563-1ba2-4fdf-ba54-314c53fce127.png)
+
+## Wordpress Configuration
 
 Install the plugin by using Add New from your plugins menu:
 
@@ -12,18 +23,48 @@ Search for `bmlt-workflow` and if it looks similar to below, install.
 
 ![image](https://user-images.githubusercontent.com/99465040/218082080-52d25634-a49e-4f50-a336-efb913c7948e.png)
 
-## Configuration
+## Plugin Configuration
 
-First step is to configure the plugin settings. Find the BMLT Workflow menu in your Wordpress administration bar and select 'Configuration'
+### Configure BMLT Integration
+
+First step is to configure the BMLT Integration settings. Find the BMLT Workflow menu in your Wordpress administration bar and select 'Configuration'
 
 ![image](https://user-images.githubusercontent.com/99465040/218082547-d8b8626b-5467-431a-ade0-6b392736b725.png)
 
 Select 'Update BMLT Root Server Configuration'
 
-![image](https://user-images.githubusercontent.com/99465040/218082983-52216295-ef9b-4ce1-96e4-a3eef8cf089e.png)
+![image](https://user-images.githubusercontent.com/99465040/219855090-63f2b09e-bb3e-4d20-bb06-0eae9dc0267b.png)
 
-Input your BMLT server address, plus a username and password for a user configured inside BMLT. This BMLT user must have the ability to edit meetings within any of the service bodies you wish to manage with the meeting update form.
+Input your BMLT server address, plus the username and password for a user configured inside BMLT.
 
-Test, or save these settings. If you've configured this correctly, you will see some ticks showing that your BMLT Root Server is available and can be logged into with these details.
+You need to test these settings before you are allowed to save. If you've configured this correctly, you will see some ticks showing that your BMLT Root Server is available and can be logged into with these details.
 
 ![image](https://user-images.githubusercontent.com/99465040/218084085-aac0e7aa-f7b6-4944-a00a-3806c8079b5b.png)
+
+### Service Body Configuration
+
+The Service Body configuration tab is where you can choose the BMLT Service Bodies that appear on the end user meeting change form.
+By ticking the 'display on end-user form' box, meetings associated with this service body will be searchable and changes/new meetings can be submitted.
+By adding users to the 'Wordpress users with access' box, wordpress users that you create can be given access to the submissions management page for this service body. If you add the same user to multiple service areas, their submissions management page will show the aggregate of all submissions for all service bodies they are given access to through this page. For more information about configuring WordPress users, see [Wordpress User Configuration] below.
+
+**Don't forget to press 'Save' to ensure your service body changes are saved to the plugin.**
+
+In the image below, users 'admin' and '2' are provided access to Mid-Hudson Area Service, and this area is also shown on the end-user form.
+
+![image](https://user-images.githubusercontent.com/99465040/219855997-dc91c023-2f98-4cd0-8843-a820c2450cbb.png)
+
+### Wordpress Form Configuration
+
+Create a new page on your WordPress site to host the meeting change form.
+
+Inside this page, you need to include the text '[bmltwf-meeting-update-form]'. Wherever this text is located, the form will be displayed when an end-user lands on this page.
+
+![image](https://user-images.githubusercontent.com/99465040/219856305-ae568e58-566d-46d1-857c-a1483971365a.png)
+
+![image](https://user-images.githubusercontent.com/99465040/219856338-62609e21-d3ab-45c8-8f2f-a6039d2dee2a.png)
+
+If everything is going well, by selecting 'view' on your page from the WordPress pages tab, you should see a working BMLT Meeting Change form and be able to search for meetings and perform meeting change requests.
+
+![image](https://user-images.githubusercontent.com/99465040/219856427-6c124a84-02af-45b4-ac07-c79cf1965275.png)
+
+### Wordpress User Configuration
