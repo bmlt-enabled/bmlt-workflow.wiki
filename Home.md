@@ -1,4 +1,4 @@
-# HOWTO: BMLT-Workflow for Admins
+# HOWTO: BMLT-Workflow for Wordpress Admins
 
 ## Installation
 
