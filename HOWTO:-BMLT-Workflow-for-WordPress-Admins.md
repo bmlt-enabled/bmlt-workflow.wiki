@@ -101,18 +101,18 @@ This section describes all the options currently available on the plugin configu
     * This setting determines whether the Delete button will be enabled for trusted servants within the submission page. Deleting a submission removes it entirely from the list, but does not affect the meeting it refers to.
 
 * Remove Virtual Meeting details when venue is changed to 'face to face'
-** If a user submits a meeting change and may adjust the venue type from Virtual Only to Face-to-Face. This setting determines whether we clear the virtual meeting settings entirely during this type of change, or if we leave them in BMLT.
+    * If a user submits a meeting change and may adjust the venue type from Virtual Only to Face-to-Face. This setting determines whether we clear the virtual meeting settings entirely during this type of change, or if we leave them in BMLT.
 
 * Optional form fields
-** Depending on your use of BMLT, you may want to enable or disable some form fields, make them required, or rename them entirely. For example, some countries may use the term 'Zip Code' and others may use 'Post Code'. This section allows you to change the display of these fields and the associated behaviour of the submission form.
+    * Depending on your use of BMLT, you may want to enable or disable some form fields, make them required, or rename them entirely. For example, some countries may use the term 'Zip Code' and others may use 'Post Code'. This section allows you to change the display of these fields and the associated behaviour of the submission form.
 
 * Field Service Office configuration
-** The Australian Region emails the local field service office on new meeting creation, to allow them to send out new meeting packs. This feature is optional, so this setting allows you to disable this functionality, or change the email address for your local FSO.
+    * The Australian Region emails the local field service office on new meeting creation, to allow them to send out new meeting packs. This feature is optional, so this setting allows you to disable this functionality, or change the email address for your local FSO.
 
 * Email Template for New Meeting
-** This is the email template sent to the form users when they successfully submit a meeting change. 
+    * This is the email template sent to the form users when they successfully submit a meeting change. 
 
-* Email template field substitution
+### Email template field substitution
 You can add fields to the email templates to substitute content from the form submission
 
 The following fields are currently supported:
