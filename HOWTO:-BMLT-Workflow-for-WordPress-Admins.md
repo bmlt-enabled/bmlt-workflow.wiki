@@ -103,7 +103,7 @@ This section describes all the options currently available on the plugin configu
 * Email Template for New Meeting
     * This is the email template sent to the form users when they successfully submit a meeting change. 
 
-### Email template field substitution
+## Email template field substitution
 You can add fields to the email templates to substitute content from the form submission
 
 The following fields are currently supported:
