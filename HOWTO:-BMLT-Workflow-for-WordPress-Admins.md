@@ -78,15 +78,7 @@ If everything is going well, by selecting 'view' on your page from the WordPress
 ![image](https://user-images.githubusercontent.com/99465040/219856427-6c124a84-02af-45b4-ac07-c79cf1965275.png)
 
 
-
-# WordPress User Configuration
-
-You can assign any WordPress user permission to manage submissions for a service body. As you will likely not want to give any more access to WordPress to most plugin users, you can assign them the 'BMLT Workflow Trusted Servant' role when creating them within WordPress.
-This role only has permission to view the submission page, and will be filtered by the service bodies that your user is assigned to.
-
-![image](https://user-images.githubusercontent.com/99465040/219906700-6df1c1f1-c573-4f54-9acf-f2a95883ec6b.png)
-
-## Plugin Configuration Options
+# Plugin Configuration Options
 
 This section describes all the options currently available on the plugin configuration page.
 
@@ -125,3 +117,11 @@ Within fso template body only:
 Within submitter template body only:
 - `{field:submission}`
 
+
+
+# WordPress User Configuration
+
+You can assign any WordPress user permission to manage submissions for a service body. As you will likely not want to give any more access to WordPress to most plugin users, you can assign them the 'BMLT Workflow Trusted Servant' role when creating them within WordPress.
+This role only has permission to view the submission page, and will be filtered by the service bodies that your user is assigned to.
+
+![image](https://user-images.githubusercontent.com/99465040/219906700-6df1c1f1-c573-4f54-9acf-f2a95883ec6b.png)
