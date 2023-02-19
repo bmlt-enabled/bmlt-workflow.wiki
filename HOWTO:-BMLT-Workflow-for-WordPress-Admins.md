@@ -1,15 +1,15 @@
-# HOWTO: BMLT-Workflow for Wordpress Admins
+# HOWTO: BMLT-Workflow for WordPress Admins
 
 
 ## Installation
 
-You must have a functioning Wordpress installation to install this plugin. To use the plugin effectively, you require a functioning BMLT server, with BMLT version number >= 2.16.4 , and a login on the BMLT server that will be used to make meeting changes on behalf of change approvers.
+You must have a functioning WordPress installation to install this plugin. To use the plugin effectively, you require a functioning BMLT server, with BMLT version number >= 2.16.4 , and a login on the BMLT server that will be used to make meeting changes on behalf of change approvers.
 
 
 
 ## BMLT Configuration
 
-The plugin works by making changes to BMLT on behalf of Wordpress users. To facilitate this, it requires you to create a BMLT user that will be used to make changes to BMLT meetings.
+The plugin works by making changes to BMLT on behalf of WordPress users. To facilitate this, it requires you to create a BMLT user that will be used to make changes to BMLT meetings.
 This BMLT user needs to be a Service Body Administrator, and enabled to edit for any of the service bodies you wish to use within BMLT-Workflow. Pick a random password for this user and save it somewhere, as you'll need it to configure BMLT integration in the plugin.
 
 ![image](https://user-images.githubusercontent.com/99465040/219855694-3bc7b8f0-8e73-4b3d-8dec-a096d2fc3746.png)
@@ -18,7 +18,7 @@ This BMLT user needs to be a Service Body Administrator, and enabled to edit for
 
 
 
-## Wordpress Configuration
+## WordPress Configuration
 
 Install the plugin by using Add New from your plugins menu:
 
@@ -34,7 +34,7 @@ Search for `bmlt-workflow` and if it looks similar to below, install.
 
 ### Configure BMLT Integration
 
-First step is to configure the BMLT Integration settings. Find the BMLT Workflow menu in your Wordpress administration bar and select 'Configuration'
+First step is to configure the BMLT Integration settings. Find the BMLT Workflow menu in your WordPress administration bar and select 'Configuration'
 
 ![image](https://user-images.githubusercontent.com/99465040/218082547-d8b8626b-5467-431a-ade0-6b392736b725.png)
 
@@ -54,7 +54,7 @@ You need to test these settings before you are allowed to save. If you've config
 
 The Service Body configuration tab is where you can choose the BMLT Service Bodies that appear on the end user meeting change form.
 By ticking the 'display on end-user form' box, meetings associated with this service body will be searchable and changes/new meetings can be submitted.
-By adding users to the 'Wordpress users with access' box, wordpress users that you create can be given access to the submissions management page for this service body. If you add the same user to multiple service areas, their submissions management page will show the aggregate of all submissions for all service bodies they are given access to through this page. For more information about configuring WordPress users, see [[Wordpress User Configuration]](https://github.com/bmlt-enabled/bmlt-workflow/wiki/HOWTO:-BMLT-Workflow-for-Wordpress-Admins#wordpress-user-configuration) below.
+By adding users to the 'WordPress users with access' box, WordPress users that you create can be given access to the submissions management page for this service body. If you add the same user to multiple service areas, their submissions management page will show the aggregate of all submissions for all service bodies they are given access to through this page. For more information about configuring WordPress users, see [[WordPress User Configuration]](https://github.com/bmlt-enabled/bmlt-workflow/wiki/HOWTO:-BMLT-Workflow-for-WordPress-Admins#wordpress-user-configuration) below.
 
 **Don't forget to press 'Save' to ensure your service body changes are saved to the plugin.**
 
@@ -80,5 +80,10 @@ If everything is going well, by selecting 'view' on your page from the WordPress
 
 
 
-## Wordpress User Configuration
+## WordPress User Configuration
+
+You can assign any WordPress user permission to manage submissions for a service body. As you will likely not want to give any more access to WordPress to most plugin users, you can assign them the 'BMLT Workflow Trusted Servant' role when creating them within WordPress.
+This role only has permission to view the submission page, and will be filtered by the service bodies that your user is assigned to.
+
+![image](https://user-images.githubusercontent.com/99465040/219906700-6df1c1f1-c573-4f54-9acf-f2a95883ec6b.png)
 
