@@ -92,10 +92,10 @@ This role only has permission to view the submission page, and will be filtered 
 This section describes all the options currently available on the plugin configuration page.
 
 * Email From Address 
-* * When the plugin sends notifications to a submitter, or notifies the trusted servants that they have a new submission to approve, this will be the email address used in the From: line
+ * When the plugin sends notifications to a submitter, or notifies the trusted servants that they have a new submission to approve, this will be the email address used in the From: line
 
 * Default for close meeting submission
-* * Close meeting submissions can either unpublish or delete the meeting entirely. This setting chooses the default for trusted servants, but they can always override this at the time they approve a close meeting submission.
+ * Close meeting submissions can either unpublish or delete the meeting entirely. This setting chooses the default for trusted servants, but they can always override this at the time they approve a close meeting submission.
 
 * Trusted servants can delete submissions
 ** This setting determines whether the Delete button will be enabled for trusted servants within the submission page. Deleting a submission removes it entirely from the list, but does not affect the meeting it refers to.
