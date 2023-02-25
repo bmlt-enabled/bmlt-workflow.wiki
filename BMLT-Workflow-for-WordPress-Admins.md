@@ -1,15 +1,15 @@
 
 # Installation
 
-You must have a functioning WordPress installation to install this plugin. To use the plugin effectively, you require a functioning BMLT server, with BMLT version number >= 2.16.4 , and a login on the BMLT server that will be used to make meeting changes on behalf of trusted servants.
+You must have a functioning WordPress installation to install this plugin. To use the plugin effectively, you require a functioning BMLT Root Server, with BMLT version number >= 2.16.4 , and a login on the BMLT Root Server that will be used to make meeting changes on behalf of trusted servants.
 
 
 
-# BMLT Configuration
+# BMLT Root Server Configuration
 
-The plugin works by making changes to BMLT on behalf of WordPress users. To facilitate this, it requires you to create a BMLT user that will be used to make changes to BMLT meetings.
+The plugin works by making changes to BMLT on behalf of WordPress users (Trusted Servants). To facilitate this, it requires you to create a BMLT Root Server user that will be used to make changes to BMLT meetings.
 
-This BMLT user needs to be a Service Body Administrator, and enabled to edit for any of the service bodies you wish to use within BMLT-Workflow. Pick a random password for this user and save it somewhere, as you'll need it to configure BMLT integration in the plugin.
+This BMLT Root Server user needs to be a Service Body Administrator, and enabled to edit for any of the service bodies you wish to use within the BMLT Workflow plugin. Pick a random password for this user and save it somewhere, as you'll need it to configure BMLT integration in the plugin.
 
 ![image](https://user-images.githubusercontent.com/99465040/219855694-3bc7b8f0-8e73-4b3d-8dec-a096d2fc3746.png)
 
