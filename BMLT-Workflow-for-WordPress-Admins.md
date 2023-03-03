@@ -92,7 +92,7 @@ This section describes all the options currently available on the plugin configu
     * This setting determines whether the Delete button will be enabled for trusted servants within the submission page. Deleting a submission removes it entirely from the list, but does not affect the meeting it refers to.
 
 * Google Maps API Key
-    * BMLT Workflow requires Google Maps connectivity to display the map view in the quickedit window (Maps Javascript API) and to geolocate meetings before sending to BMLT (Geolocation API). BMLT Workflow can either use a Google Maps API retrieved from the BMLT Root Server, or you can provide a custom API key just for BMLT Workflow. If you have issues with Google Maps, such as having referer restrictions on your BMLT Root Server API key, you can use a custom API key here instead.
+    * BMLT Workflow requires Google Maps connectivity to display the map view in the quickedit window (Maps Javascript API) and to geolocate meetings before sending to BMLT (Geolocation API). BMLT Workflow can either use a Google Maps API retrieved from the BMLT Root Server, or you can provide a custom API key just for BMLT Workflow. If you have issues with Google Maps, such as having referer restrictions on your BMLT Root Server API key, you can use a custom API key here instead. See https://github.com/bmlt-enabled/bmlt-workflow/wiki/BMLT-Workflow-for-WordPress-Admins#google-maps-api-key for more details.
 
 * Remove Virtual Meeting details when venue is changed to 'face to face'
     * If a user submits a meeting change and may adjust the venue type from Virtual Only to Face-to-Face. This setting determines whether we clear the virtual meeting settings entirely during this type of change, or if we leave them in BMLT.
@@ -131,5 +131,8 @@ This role only has permission to view the submission page, and will be filtered 
 
 # Google Maps API Key
 
-The following settings should be configured for your custom Google Maps API key. Ensure you have created the restrictions on APIs to Maps Javascript API and Geolocation API. **Do not use an unrestricted key for this plugin**
+The following settings should be configured for your custom Google Maps API key. Ensure you have created the restrictions on APIs to Maps Javascript API and Geolocation API.
+
+**Do not use an unrestricted key for this plugin.**
+
 ![image](https://user-images.githubusercontent.com/99465040/222647252-57eae5dd-56cf-46a1-a40c-a38af6354c7b.png)
