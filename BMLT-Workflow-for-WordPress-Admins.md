@@ -128,3 +128,8 @@ You can assign any WordPress user permission to manage submissions for a service
 This role only has permission to view the submission page, and will be filtered by the service bodies that your user is assigned to.
 
 ![image](https://user-images.githubusercontent.com/99465040/219906700-6df1c1f1-c573-4f54-9acf-f2a95883ec6b.png)
+
+# Google Maps API Key
+
+The following settings should be configured for your custom Google Maps API key. Ensure you have created the restrictions on APIs to Maps Javascript API and Geolocation API. **Do not use an unrestricted key for this plugin**
+![image](https://user-images.githubusercontent.com/99465040/222647252-57eae5dd-56cf-46a1-a40c-a38af6354c7b.png)
