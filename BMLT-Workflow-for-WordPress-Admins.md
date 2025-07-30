@@ -106,6 +106,9 @@ This section describes all the options currently available on the plugin configu
 * Email Template for New Meeting
     * This is the email template sent to the form users when they successfully submit a meeting change. 
 
+* Correspondence Form
+    * Use this field to enable the correspondence feature, by publishing a wordpress page containing the `[bmltwf-correspondence-form]` shortcode and selecting it here. Once you have chosen a page, the feature will be enabled in the submissions management page.
+
 ## Email template field substitution
 You can add fields to the email templates to substitute content from the form submission
 
@@ -136,3 +139,8 @@ The following settings should be configured for your custom Google Maps API key.
 **Do not use an unrestricted key for this plugin.**
 
 ![image](https://user-images.githubusercontent.com/99465040/222647252-57eae5dd-56cf-46a1-a40c-a38af6354c7b.png)
+
+# Correspondence
+
+1.1.28 of the plugin introduces the correspondence feature. Correspondence allows a Trusted Servant to send a message to a submitter, who will receive an email telling them that correspondence is available. The submitter will receive a link back to a correspondence view page where they can respond to the Trusted Servant.
+Correspondence is available until the meeting submission has been approved/rejected/deleted or for 3 months after the last correspondence. After this period the correspondence public page will no longer show the thread.
