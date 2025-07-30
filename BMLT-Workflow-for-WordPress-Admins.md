@@ -67,7 +67,7 @@ In the image below, trusted servants with WordPress accounts 'admin' and '2' are
 
 Create a new page on your WordPress site to host the meeting change form.
 
-Inside this page, you need to include the text '[bmltwf-meeting-update-form]'. Wherever this text is located, the form will be displayed when an end-user lands on this page.
+Inside this page, you need to include the text `[bmltwf-meeting-update-form]`. Wherever this text is located, the form will be displayed when an end-user lands on this page.
 
 ![image](https://user-images.githubusercontent.com/99465040/219856305-ae568e58-566d-46d1-857c-a1483971365a.png)
 
@@ -77,7 +77,7 @@ If everything is going well, by selecting 'view' on your page from the WordPress
 
 ![image](https://user-images.githubusercontent.com/99465040/219856427-6c124a84-02af-45b4-ac07-c79cf1965275.png)
 
-To use the correspondence feature, you can add another page containing the shortcode ' [bmltwf-correspondence-form]' and configure the BMLT plugin to use that via the Correspondence Page option.
+To use the correspondence feature, you can add another page containing the shortcode `[bmltwf-correspondence-form]` and configure the BMLT Workflow plugin to use that via the Correspondence Page option.
 
 # Plugin Configuration Options
 
@@ -143,5 +143,6 @@ The following settings should be configured for your custom Google Maps API key.
 
 # Correspondence
 
-1.1.28 of the plugin introduces the correspondence feature. Correspondence allows a Trusted Servant to send a message to a submitter, who will receive an email telling them that correspondence is available. The submitter will receive a link back to a correspondence view page where they can respond to the Trusted Servant.
+1.1.28 of the plugin introduces the correspondence feature. Correspondence allows a Trusted Servant to send a message to a submitter, who will receive an email telling them that correspondence is available. The submitter will receive a link back to a correspondence view page where they can respond to the Trusted Servant. 
 Correspondence is available until the meeting submission has been approved/rejected/deleted or for 3 months after the last correspondence. After this period the correspondence public page will no longer show the thread.
+To enable the correspondence feature, publish a page containing the shortcode `[bmltwf-correspondence-form]` and configure the BMLT Workflow plugin to use that via the Correspondence Page option.
