@@ -144,5 +144,7 @@ The following settings should be configured for your custom Google Maps API key.
 # Correspondence
 
 1.1.28 of the plugin introduces the correspondence feature. Correspondence allows a Trusted Servant to send a message to a submitter, who will receive an email telling them that correspondence is available. The submitter will receive a link back to a correspondence view page where they can respond to the Trusted Servant. 
-Correspondence is available until the meeting submission has been approved/rejected/deleted or for 3 months after the last correspondence. After this period the correspondence public page will no longer show the thread.
+
+Correspondence is available until the meeting submission has been approved/rejected/deleted or for 3 months after the last correspondence. After this period the correspondence public page will no longer show the thread. Correspondence can also only be initiated by a Trusted Servant, however after you've initiated correspondence the submitter can continue to add more correspondence to the thread.
+
 To enable the correspondence feature, publish a page containing the shortcode `[bmltwf-correspondence-form]` and configure the BMLT Workflow plugin to use that via the Correspondence Page option.
