@@ -77,6 +77,7 @@ If everything is going well, by selecting 'view' on your page from the WordPress
 
 ![image](https://user-images.githubusercontent.com/99465040/219856427-6c124a84-02af-45b4-ac07-c79cf1965275.png)
 
+To use the correspondence feature, you can add another page containing the shortcode ' [bmltwf-correspondence-form]' and configure the BMLT plugin to use that via the Correspondence Page option.
 
 # Plugin Configuration Options
 
@@ -107,7 +108,7 @@ This section describes all the options currently available on the plugin configu
     * This is the email template sent to the form users when they successfully submit a meeting change. 
 
 * Correspondence Form
-    * Use this field to enable the correspondence feature, by publishing a wordpress page containing the `[bmltwf-correspondence-form]` shortcode and selecting it here. Once you have chosen a page, the feature will be enabled in the submissions management page.
+    * Use this field to enable the correspondence feature, by publishing a wordpress page containing the '[bmltwf-correspondence-form]' shortcode and selecting it here. Once you have chosen a page, the feature will be enabled in the submissions management page.
 
 ## Email template field substitution
 You can add fields to the email templates to substitute content from the form submission
