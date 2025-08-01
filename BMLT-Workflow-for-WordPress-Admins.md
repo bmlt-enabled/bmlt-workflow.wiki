@@ -111,6 +111,7 @@ This section describes all the options currently available on the plugin configu
     * Use this field to enable the correspondence feature, by publishing a wordpress page containing the '[bmltwf-correspondence-form]' shortcode and selecting it here. Once you have chosen a page, the feature will be enabled in the submissions management page.
 
 ## Email template field substitution
+
 You can add fields to the email templates to substitute content from the form submission
 
 The following fields are currently supported:
@@ -118,13 +119,35 @@ The following fields are currently supported:
 Within fso template body only:
 - `{field:submitter_name}`
 - `{field:contact_number}`
-- `{field:meeting_name}`
+- `{field:name}`
 - `{field:starter_kit_postal_address}`
 
 Within submitter template body only:
 - `{field:submission}`
 
+Within admin notification template body only:
+- `{field:change_id}`
+- `{field:submitter_name}`
+- `{field:submitter_email}`
+- `{field:submission_type}`
+- `{field:service_body_name}`
+- `{field:submission_time}`
+- `{field:submission}`
+- `{field:admin_url}`
+- `{field:site_name}`
 
+Within correspondence admin template body only:
+- `{field:change_id}`
+- `{field:submitter_name}`
+- `{field:admin_url}`
+- `{field:site_name}`
+- `{field:last_correspondence}`
+
+Within correspondence submitter template body only:
+- `{field:submitter_name}`
+- `{field:correspondence_url}`
+- `{field:site_name}`
+- `{field:last_correspondence}`
 
 # WordPress User Configuration
 
