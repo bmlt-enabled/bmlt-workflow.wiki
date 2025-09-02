@@ -134,7 +134,7 @@ These fields are automatically available in all email templates:
 When a meeting ID is associated with the submission, all BMLT meeting data becomes available:
 
 - `{field:meeting_name}` - Meeting name from BMLT
-- `{field:meeting_day}` - Meeting day (1=Sunday, 2=Monday, etc.)
+- `{field:meeting_day}` - Meeting day
 - `{field:meeting_start_time}` - Meeting start time
 - `{field:meeting_location_text}` - Meeting location name
 - `{field:meeting_location_street}` - Street address
