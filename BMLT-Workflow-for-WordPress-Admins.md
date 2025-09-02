@@ -109,45 +109,92 @@ This section describes all the options currently available on the plugin configu
 
 * Correspondence Form
     * Use this field to enable the correspondence feature, by publishing a wordpress page containing the '[bmltwf-correspondence-form]' shortcode and selecting it here. Once you have chosen a page, the feature will be enabled in the submissions management page.
+## Email Template Field Substitution
 
-## Email template field substitution
+You can add fields to email templates to substitute content from form submissions and meeting data. The system now provides a comprehensive set of fields available across all email types.
 
-You can add fields to the email templates to substitute content from the form submission
+### Common Fields (Available in All Email Templates)
 
-The following fields are currently supported:
+These fields are automatically available in all email templates:
 
-Within fso template body only:
-- `{field:submitter_name}`
-- `{field:contact_number}`
-- `{field:name}`
-- `{field:starter_kit_postal_address}`
+**Site Information:**
+- `{field:site_name}` - WordPress site name
+- `{field:admin_url}` - Link to BMLT Workflow admin submissions page
 
-Within submitter template body only:
-- `{field:submission}`
+**Submission Information:**
+- `{field:change_id}` - Submission ID number
+- `{field:submitter_name}` - Full name of person who submitted the form
+- `{field:submitter_email}` - Email address of submitter
+- `{field:submission_type}` - Type of submission (New Meeting, Modify Meeting, Close Meeting)
+- `{field:service_body_name}` - Name of the service body
+- `{field:submission_time}` - When the submission was made
+- `{field:name}` - Meeting name from submission
 
-Within admin notification template body only:
-- `{field:change_id}`
-- `{field:submitter_name}`
-- `{field:submitter_email}`
-- `{field:submission_type}`
-- `{field:service_body_name}`
-- `{field:submission_time}`
-- `{field:submission}`
-- `{field:admin_url}`
-- `{field:site_name}`
+**Meeting Data Fields (When Available):**
+When a meeting ID is associated with the submission, all BMLT meeting data becomes available:
 
-Within correspondence admin template body only:
-- `{field:change_id}`
-- `{field:submitter_name}`
-- `{field:admin_url}`
-- `{field:site_name}`
-- `{field:last_correspondence}`
+- `{field:meeting_name}` - Meeting name from BMLT
+- `{field:meeting_day}` - Meeting day (1=Sunday, 2=Monday, etc.)
+- `{field:meeting_start_time}` - Meeting start time
+- `{field:meeting_location_text}` - Meeting location name
+- `{field:meeting_location_street}` - Street address
+- `{field:meeting_location_municipality}` - City/town
+- `{field:meeting_location_province}` - State/province
+- `{field:meeting_location_postal_code_1}` - Postal/ZIP code
+- `{field:meeting_location_nation}` - Country
+- `{field:meeting_formatIds}` - Meeting format IDs
+- `{field:meeting_published}` - Publication status
+- `{field:meeting_serviceBodyId}` - Service body ID
+- And all other BMLT meeting fields with `meeting_` prefix
 
-Within correspondence submitter template body only:
-- `{field:submitter_name}`
-- `{field:correspondence_url}`
-- `{field:site_name}`
-- `{field:last_correspondence}`
+### Email-Specific Fields
+
+**Admin Notification Emails:**
+- `{field:submission}` - Formatted table of submission details
+
+**Submitter Acknowledgement Emails:**
+- `{field:submission}` - Formatted table of submission details
+
+**Approval Emails:**
+- `{field:action_message}` - Message from trusted servant (if provided)
+
+**FSO (Starter Kit) Emails:**
+- `{field:contact_number}` - Contact phone number
+- `{field:starter_kit_postal_address}` - Mailing address for starter kit
+
+**Correspondence Emails:**
+- `{field:correspondence_url}` - Link for submitter to view/reply to correspondence
+- `{field:last_correspondence}` - Content of the most recent message
+
+### Subject Line Support
+
+All email templates now support field substitution in both subject lines and email bodies. Custom subject lines can be configured for each email type and will use the same field substitution system.
+
+### Usage Examples
+
+**Subject Line with Meeting Data:**
+
+```
+Subject: Update for {field:meeting_name} - ID #{field:change_id}
+```
+**Email Body with Meeting Information:**
+```html
+Dear {field:submitter_name},
+
+Your request for {field:meeting_name} has been processed.
+
+Meeting Details:
+- Day: {field:meeting_day}
+- Time: {field:meeting_start_time}
+- Location: {field:meeting_location_text}
+- Address: {field:meeting_location_street}, {field:meeting_location_municipality}
+
+Submission ID: {field:change_id}
+Service Body: {field:service_body_name}
+```
+
+Conditional Content:
+Fields that don't exist or are empty will be replaced with empty strings, so templates remain functional even when optional data isn't available.
 
 # WordPress User Configuration
 
