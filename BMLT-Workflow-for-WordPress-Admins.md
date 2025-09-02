@@ -1,7 +1,7 @@
 
 # Installation
 
-You must have a functioning WordPress installation to install this plugin. To use the plugin effectively, you require a functioning BMLT Root Server, with BMLT version number >= 2.16.4 , and a login on the BMLT Root Server that will be used to make meeting changes on behalf of trusted servants.
+You must have a functioning WordPress installation to install this plugin. To use the plugin effectively, you require a functioning BMLT Root Server, with BMLT version number >= 3.0.0 , and a login on the BMLT Root Server that will be used to make meeting changes on behalf of trusted servants.
 
 
 
@@ -170,6 +170,9 @@ When a meeting ID is associated with the submission, all BMLT meeting data becom
 
 All email templates now support field substitution in both subject lines and email bodies. Custom subject lines can be configured for each email type and will use the same field substitution system.
 
+### Conditional Content
+Fields that don't exist or are empty will be replaced with empty strings, so templates remain functional even when optional data isn't available.
+
 ### Usage Examples
 
 **Subject Line with Meeting Data:**
@@ -192,9 +195,6 @@ Meeting Details:
 Submission ID: {field:change_id}
 Service Body: {field:service_body_name}
 ```
-
-Conditional Content:
-Fields that don't exist or are empty will be replaced with empty strings, so templates remain functional even when optional data isn't available.
 
 # WordPress User Configuration
 
